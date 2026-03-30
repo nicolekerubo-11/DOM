@@ -1,0 +1,20 @@
+.hidden {
+  display: none;
+}
+
+#menu {
+  background: #eee;
+  padding: 10px;
+}
+body {
+  color: black;
+  transition: 0.3s;
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+.dark-mode #menu {
+  background: #333;
+}
